@@ -61,11 +61,11 @@
     </section>
     <section id="gaming-portfolio">
         <h2>Gaming Portfolio</h2>
-        <p>Details about your gaming achievements and style will go here.</p>
+        <p>I love your mom.</p>
     </section>
     <section id="crypto-investments">
         <h2>Crypto Investments</h2>
-        <p>Details about your crypto trading and investing experience will go here.</p>
+        <p>loss my house.</p>
     </section>
     <section id="crypto-live-chart">
         <h2>Crypto Live Chart</h2>
